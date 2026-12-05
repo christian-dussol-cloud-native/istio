@@ -29,11 +29,10 @@ Modules will be added progressively as part of the CNCF Project Focus series.
 
 This repository provides **learning materials and reference implementations**. Always review and adapt code to your specific requirements before using in production.
 
-## License
+## Licenses
+Code (manifests, scripts, configuration) is licensed under the [Apache License 2.0](./LICENSE). Documentation and the carousel are licensed under [CC BY-SA 4.0](./LICENSE-content).
 
-This repository is licensed under Creative Commons Attribution-ShareAlike 4.0 International License.
-
-[![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0) [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
 ## 👤 Author
 

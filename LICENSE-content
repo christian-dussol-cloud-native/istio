@@ -1,0 +1,10 @@
+Content license
+
+The documentation, images and PDFs in this repository (Markdown files, and
+everything under carousel/ when present) are licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
+
+Full text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+The code (manifests, scripts, Makefile, configuration) is licensed under the
+Apache License 2.0: see LICENSE.
